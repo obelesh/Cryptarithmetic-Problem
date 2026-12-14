@@ -133,11 +133,13 @@ Y = 2
 
 ## Your Input
 
-![alt text](<Screenshot 2026-12-03 110959.png>)
+<img width="1278" height="67" alt="image" src="https://github.com/user-attachments/assets/4d963575-adff-4c8f-885a-632d5287b0dc" />
+
 
 ## Your Output
 
-![alt text](<Screenshot 2026-12-03 111015.png>)
+<img width="1273" height="262" alt="image" src="https://github.com/user-attachments/assets/dcc2cf93-5e72-4311-9236-f7a39c7675df" />
+
 
 ## Result
 
